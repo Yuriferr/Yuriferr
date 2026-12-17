@@ -1,6 +1,6 @@
 # Olá! 👋 Me chamo Yuri Fernandes
 
-### Desenvolvedor e Engenheiro de IA | Especialista em NLP & LLMs
+### Engenheiro de IA | Desenvolvedor de RPA | Arquiteto de sistemas
 
 🌍 **Localização:** Belo Horizonte, MG, Brasil
 💼 **LinkedIn:** [linkedin.com/in/yuriferr](https://www.linkedin.com/in/yuriferr/)
@@ -12,13 +12,11 @@
 
 ## 🚀 Sobre Mim
 
-Sou um **Desenvolvedor e Engenheiro de IA**, apaixonado por construir soluções que unem eficiência e inovação tecnológica. 
+Sou **Engenheiro de IA e desenvolvedor back-end**, com foco em IA aplicada, automação de processos e arquitetura de sistemas.
 
-Atualmente, atuo no time de **Governança de Processos de Arquitetura no Banco BV** (alocado pela Datum), onde desenvolvo automações complexas e crio Agentes de IA utilizando ferramentas como Vertex AI e Copilot Studio para otimizar os fluxos de trabalho em larga escala.
+Atualmente atuo na **200DEV**, trabalhando com agentes de IA, MCP, n8n, RPA e visão computacional para automatizar fluxos e reduzir trabalho manual.
 
-Minha base é fundamentada no desenvolvimento Full Stack (React, Node.js, Python), mas meu foco principal está na implementação de Machine Learning, processamento de linguagem natural (NLP) e integração de LLMs. Sou pós-graduado em **IA para Devs pela FIAP** e movido por um perfil autodidata forte. Minha dedicação em explorar conteúdos profundamente me rendeu destaque como exemplo pelo CEO da Alura logo no início da minha especialização.
-
-Busco novos desafios e oportunidades como **Engenheiro de Machine Learning** ou **Desenvolvedor de IA**, onde eu possa aplicar minha expertise em dados e automação para resolver problemas reais e gerar impacto.
+Minha base é fundamentada em desenvolvimento Full Stack (React, Node.js, Python), com experiência em SQL/PL/SQL, pipelines de dados e integração de LLMs. Sou pós-graduado em **IA para Devs pela FIAP**.
 
 ---
 
@@ -41,7 +39,6 @@ Busco novos desafios e oportunidades como **Engenheiro de Machine Learning** ou 
 ![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?logo=typescript&logoColor=white)
 ![React](https://img.shields.io/badge/-React-61DAFB?logo=react&logoColor=black)
 ![Node.js](https://img.shields.io/badge/-Node.js-339933?logo=node.js&logoColor=white)
-![Copilot Studio](https://img.shields.io/badge/-Copilot%20Studio-0078D4?logo=microsoft&logoColor=white)
 ![N8N](https://img.shields.io/badge/-N8N-1A1A1A?logo=n8n&logoColor=white)
 ![Power Automate](https://img.shields.io/badge/-Power%20Automate-0078D4?logo=powerautomate&logoColor=white)
 
